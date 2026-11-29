@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-27T05:44",
-  "from": "2026-11-27",
-  "to": "2027-01-01",
+  "updated": "2026-11-29T05:44",
+  "from": "2026-11-29",
+  "to": "2027-01-03",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -77,9 +77,9 @@
   ],
   "events": [
     {
-      "date": "2026-11-27",
-      "start": "09:00",
-      "end": "11:00",
+      "date": "2026-11-29",
+      "start": "13:00",
+      "end": "15:30",
       "kind": "booked"
     },
     {
@@ -289,30 +289,6 @@
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
       "title": "Move Your Feet!"
-    },
-    {
-      "date": "2026-12-10",
-      "start": "18:00",
-      "end": "20:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-11",
-      "start": "18:00",
-      "end": "20:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-12",
-      "start": "18:00",
-      "end": "20:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-13",
-      "start": "18:00",
-      "end": "20:00",
-      "kind": "booked"
     },
     {
       "date": "2026-12-15",
