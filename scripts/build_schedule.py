@@ -15,6 +15,9 @@ Privacy rules (see scripts/schedule_config.json):
     time block: no title, no names.
   * All-day events and events marked "Free" (transparency: transparent)
     are dropped.
+  * Canceled events are dropped: ones deleted in Google Calendar (status
+    "cancelled") and ones she keeps but renames, e.g. "Cancelled Joe B at
+    Chipshot" or "CANCELED - lesson" (any spelling of "cancel" in the title).
 """
 import json
 import re
@@ -35,6 +38,13 @@ def parse_dt(value, tz):
     return dt.astimezone(tz)
 
 
+CANCELLED = re.compile(r"\bcancel(?:l?ed|lation)?\b", re.I)
+
+
+def is_cancelled(ev):
+    return ev.get("status") == "cancelled" or bool(CANCELLED.search(ev.get("summary") or ""))
+
+
 def classify(summary, cfg):
     s = " ".join(summary.lower().split())
     for rule in cfg["classes"]:
@@ -51,8 +61,8 @@ def build(raw_events, cfg, today):
     horizon = today + timedelta(days=cfg["days_ahead"])
     out = []
     for ev in raw_events:
-        if ev.get("status") == "cancelled":
-            continue
+        if is_cancelled(ev):
+            continue  # canceled: never shown, never counted as Booked
         start, end = ev.get("start", {}), ev.get("end", {})
         if "dateTime" not in start or "dateTime" not in end:
             continue  # all-day events are always private
