@@ -71,6 +71,15 @@
     .ball-row img { width: 28px; height: 28px; flex-shrink: 0; }
     .nw { white-space: nowrap; }
     @media (max-width: 640px) { .ball-row { gap: 8px; letter-spacing: .08em; } .ball-row img { width: 22px; height: 22px; } }
+    .hero-logo { display: block; width: 150px; height: auto; margin: 4px auto 6px; }
+    .news-hero p.intro { font-size: .9rem; font-weight: 600; letter-spacing: .02em; }
+    .news-hero { padding-bottom: 10px; }
+    .news > .toc { margin-top: 6px; }
+    @media (max-width: 640px) {
+      .hero-logo { width: 120px; margin: 2px auto 4px; }
+      .news-hero p.intro { font-size: .85rem; }
+      .news-hero { padding-bottom: 8px; }
+    }
   </style>
 </head>
 <body>
@@ -89,14 +98,15 @@
       <div class="container">
         <p class="eyebrow ball-row"><img src="../images/pickleball-icon.png" alt="" width="28" height="28"><span><span class="nw">Coach Katy &ldquo;the&rdquo; Savage</span> &middot; <span class="nw">Holiday 2026</span></span><img src="../images/pickleball-icon.png" alt="" width="28" height="28"></p>
         <h1>What&rsquo;s New on the Court</h1>
-        <p>4 new things this season!</p>
+        <img class="hero-logo" src="../images/katy-flex-logo.png" alt="Coach Katy &ldquo;the&rdquo; Savage flexing with a pickleball" width="520" height="392">
+        <p class="intro">4 new things this season!</p>
       </div>
     </section>
 
     <div class="container news">
       <nav class="toc" aria-label="In this issue">
         <a href="#schedule"><span>01</span>My schedule is live</a>
-        <a href="#diadem"><span>02</span>Diadem holiday deals</a>
+        <a href="#diadem"><span>02</span>Diadem deals</a>
         <a href="#savage-bucks"><span>03</span>Savage Bucks</a>
         <a href="#flex-card"><span>04</span>The Flex Card</a>
       </nav>
