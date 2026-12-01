@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30T05:44",
-  "from": "2026-11-30",
-  "to": "2027-01-04",
+  "updated": "2026-12-01T05:44",
+  "from": "2026-12-01",
+  "to": "2027-01-05",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -76,18 +76,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-11-30",
-      "start": "17:30",
-      "end": "19:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-11-30",
-      "start": "19:00",
-      "end": "20:00",
-      "kind": "booked"
-    },
     {
       "date": "2026-12-01",
       "start": "12:00",
@@ -198,6 +186,18 @@
       "date": "2026-12-04",
       "start": "15:00",
       "end": "16:00",
+      "kind": "booked"
+    },
+    {
+      "date": "2026-12-07",
+      "start": "16:00",
+      "end": "17:00",
+      "kind": "booked"
+    },
+    {
+      "date": "2026-12-07",
+      "start": "18:00",
+      "end": "19:00",
       "kind": "booked"
     },
     {
