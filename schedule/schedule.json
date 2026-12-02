@@ -26,19 +26,19 @@
       "detail": "Bring a friend or two and split the coaching.",
       "prices": [
         [
-          "2 people · 1 hour",
+          "2 people \u00b7 1 hour",
           "$40 / person"
         ],
         [
-          "2 people · 90 min",
+          "2 people \u00b7 90 min",
           "$50 / person"
         ],
         [
-          "3 people · 1 hour",
+          "3 people \u00b7 1 hour",
           "$35 / person"
         ],
         [
-          "3 people · 90 min",
+          "3 people \u00b7 90 min",
           "$45 / person"
         ]
       ],
@@ -51,11 +51,11 @@
       "detail": "Your group of 4: play a game, fix the pain points, then play again with live feedback. Go 90 minutes to get the most out of it.",
       "prices": [
         [
-          "4 people · 1 hour",
+          "4 people \u00b7 1 hour",
           "$30 / person"
         ],
         [
-          "4 people · 90 min",
+          "4 people \u00b7 90 min",
           "$40 / person"
         ]
       ],
@@ -180,7 +180,7 @@
       "end": "20:00",
       "kind": "class",
       "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 – 4.0",
+      "level": "3.0 \u2013 4.0",
       "price": "$40 per person",
       "location": "Pictona at Holly Hill",
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
@@ -380,7 +380,7 @@
       "end": "20:00",
       "kind": "class",
       "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 – 4.0",
+      "level": "3.0 \u2013 4.0",
       "price": "$40 per person",
       "location": "Pictona at Holly Hill",
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
@@ -562,7 +562,7 @@
       "end": "20:00",
       "kind": "class",
       "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 – 4.0",
+      "level": "3.0 \u2013 4.0",
       "price": "$40 per person",
       "location": "Pictona at Holly Hill",
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
