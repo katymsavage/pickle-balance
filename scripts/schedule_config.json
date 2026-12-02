@@ -36,6 +36,21 @@
     },
     {
       "match": [
+        "mixed dubs",
+        "mixed doubs",
+        "mixed doubles class",
+        "mixed doubles clinic"
+      ],
+      "title": "Mixed Dubs",
+      "coaches": "Clinic with Lane & Katy",
+      "level": null,
+      "price": "$40 per player, paid to instructors",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage"
+    },
+    {
+      "match": [
         "coached round robin"
       ],
       "title": "Coached Round Robin",

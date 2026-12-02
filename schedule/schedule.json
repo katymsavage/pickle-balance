@@ -26,19 +26,19 @@
       "detail": "Bring a friend or two and split the coaching.",
       "prices": [
         [
-          "2 people \u00b7 1 hour",
+          "2 people · 1 hour",
           "$40 / person"
         ],
         [
-          "2 people \u00b7 90 min",
+          "2 people · 90 min",
           "$50 / person"
         ],
         [
-          "3 people \u00b7 1 hour",
+          "3 people · 1 hour",
           "$35 / person"
         ],
         [
-          "3 people \u00b7 90 min",
+          "3 people · 90 min",
           "$45 / person"
         ]
       ],
@@ -51,11 +51,11 @@
       "detail": "Your group of 4: play a game, fix the pain points, then play again with live feedback. Go 90 minutes to get the most out of it.",
       "prices": [
         [
-          "4 people \u00b7 1 hour",
+          "4 people · 1 hour",
           "$30 / person"
         ],
         [
-          "4 people \u00b7 90 min",
+          "4 people · 90 min",
           "$40 / person"
         ]
       ],
@@ -180,7 +180,7 @@
       "end": "20:00",
       "kind": "class",
       "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 \u2013 4.0",
+      "level": "3.0 – 4.0",
       "price": "$40 per person",
       "location": "Pictona at Holly Hill",
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
@@ -193,6 +193,20 @@
       "start": "13:00",
       "end": "14:00",
       "kind": "booked"
+    },
+    {
+      "date": "2026-12-08",
+      "start": "18:00",
+      "end": "19:00",
+      "kind": "class",
+      "coaches": "Clinic with Lane & Katy",
+      "level": null,
+      "price": "$40 per player, paid to instructors",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Mixed Dubs"
     },
     {
       "date": "2026-12-08",
@@ -278,6 +292,20 @@
     },
     {
       "date": "2026-12-15",
+      "start": "18:00",
+      "end": "19:00",
+      "kind": "class",
+      "coaches": "Clinic with Lane & Katy",
+      "level": null,
+      "price": "$40 per player, paid to instructors",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Mixed Dubs"
+    },
+    {
+      "date": "2026-12-15",
       "start": "19:00",
       "end": "20:00",
       "kind": "class",
@@ -352,13 +380,27 @@
       "end": "20:00",
       "kind": "class",
       "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 \u2013 4.0",
+      "level": "3.0 – 4.0",
       "price": "$40 per person",
       "location": "Pictona at Holly Hill",
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
       "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
       "signup_label": "Register on CourtReserve",
       "title": "Master Class with Katy & Evan: Resets"
+    },
+    {
+      "date": "2026-12-22",
+      "start": "18:00",
+      "end": "19:00",
+      "kind": "class",
+      "coaches": "Clinic with Lane & Katy",
+      "level": null,
+      "price": "$40 per player, paid to instructors",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Mixed Dubs"
     },
     {
       "date": "2026-12-22",
@@ -429,6 +471,20 @@
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
       "title": "Move Your Feet!"
+    },
+    {
+      "date": "2026-12-29",
+      "start": "18:00",
+      "end": "19:00",
+      "kind": "class",
+      "coaches": "Clinic with Lane & Katy",
+      "level": null,
+      "price": "$40 per player, paid to instructors",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Mixed Dubs"
     },
     {
       "date": "2026-12-29",
@@ -506,13 +562,27 @@
       "end": "20:00",
       "kind": "class",
       "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 \u2013 4.0",
+      "level": "3.0 – 4.0",
       "price": "$40 per person",
       "location": "Pictona at Holly Hill",
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
       "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
       "signup_label": "Register on CourtReserve",
       "title": "Master Class with Katy & Evan: Drop-Shots"
+    },
+    {
+      "date": "2027-01-05",
+      "start": "18:00",
+      "end": "19:00",
+      "kind": "class",
+      "coaches": "Clinic with Lane & Katy",
+      "level": null,
+      "price": "$40 per player, paid to instructors",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Mixed Dubs"
     },
     {
       "date": "2027-01-05",
