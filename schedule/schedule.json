@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T05:44",
-  "from": "2026-12-02",
-  "to": "2027-01-06",
+  "updated": "2026-12-03T05:44",
+  "from": "2026-12-03",
+  "to": "2027-01-07",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -76,54 +76,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-12-02",
-      "start": "11:00",
-      "end": "12:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-02",
-      "start": "12:00",
-      "end": "12:30",
-      "kind": "class",
-      "coaches": "Clinic by Katy & Lisa",
-      "level": null,
-      "price": "$40 per person, paid to instructor",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Duos 'n Pros"
-    },
-    {
-      "date": "2026-12-02",
-      "start": "12:30",
-      "end": "13:00",
-      "kind": "class",
-      "coaches": "Clinic by Katy & Lisa",
-      "level": null,
-      "price": "$40 per person, paid to instructor",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Duos 'n Pros"
-    },
-    {
-      "date": "2026-12-02",
-      "start": "13:00",
-      "end": "14:30",
-      "kind": "class",
-      "coaches": "Clinic with Lisa & Katy",
-      "level": "Intermediate",
-      "price": "$40 per person, paid to coaches (cash, Zelle or Venmo)",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Focused drills and coached gameplay, with a different focus each week. Improve consistency, shot selection and movement, followed by guided play with live feedback.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Dink. Drill. Dominate!"
-    },
     {
       "date": "2026-12-03",
       "start": "11:00",
@@ -221,6 +173,12 @@
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
       "title": "Move Your Feet!"
+    },
+    {
+      "date": "2026-12-09",
+      "start": "11:00",
+      "end": "12:00",
+      "kind": "booked"
     },
     {
       "date": "2026-12-09",
@@ -597,6 +555,48 @@
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
       "title": "Move Your Feet!"
+    },
+    {
+      "date": "2027-01-06",
+      "start": "12:00",
+      "end": "12:30",
+      "kind": "class",
+      "coaches": "Clinic by Katy & Lisa",
+      "level": null,
+      "price": "$40 per person, paid to instructor",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Duos 'n Pros"
+    },
+    {
+      "date": "2027-01-06",
+      "start": "12:30",
+      "end": "13:00",
+      "kind": "class",
+      "coaches": "Clinic by Katy & Lisa",
+      "level": null,
+      "price": "$40 per person, paid to instructor",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Duos 'n Pros"
+    },
+    {
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "14:30",
+      "kind": "class",
+      "coaches": "Clinic with Lisa & Katy",
+      "level": "Intermediate",
+      "price": "$40 per person, paid to coaches (cash, Zelle or Venmo)",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Focused drills and coached gameplay, with a different focus each week. Improve consistency, shot selection and movement, followed by guided play with live feedback.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Dink. Drill. Dominate!"
     }
   ]
 }
