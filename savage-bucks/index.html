@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Savage Bucks Gift Cards | Coach Katy</title>
+  <meta name="description" content="Savage Bucks gift cards for classes, clinics and lessons with Coach Katy “the” Savage. $25, $40 and $65, plus $20 in Bonus Bucks for every $100.">
+  <meta property="og:title" content="Savage Bucks: gift cards from Coach Katy">
+  <meta property="og:description" content="$25, $40 and $65 gift cards for classes, clinics and lessons. Get $20 in Bonus Bucks for every $100.">
+  <meta property="og:url" content="https://picklebalance.co/savage-bucks/">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    :root { --card-bg: #ffffff; --sb-accent: #0b6e6d; --sb-accent-soft: #e3f3f2; }
+    @media (prefers-color-scheme: dark) { :root { --card-bg: #172133; --sb-accent: #5fd0cc; --sb-accent-soft: #12333a; } }
+    .sub-nav { display: flex; gap: 18px; align-items: center; }
+    .sub-nav a { text-decoration: none; color: var(--color-text); font-weight: 500; }
+
+    .sb-hero { padding: 40px 0 8px; text-align: center; }
+    .sb-hero .hero-logo { display: block; width: 150px; height: auto; margin: 0 auto 6px; }
+    .sb-hero h1 { font-size: clamp(2rem, 5.5vw, 3rem); margin: 0 0 8px; }
+    .sb-hero p { color: var(--color-text-muted); max-width: 560px; margin: 0 auto; font-size: 1.05rem; }
+    .bonus-banner { display: inline-block; margin-top: 14px; background: var(--sb-accent-soft); color: var(--color-text); border: 1px solid var(--sb-accent); border-radius: 999px; padding: 8px 16px; font-weight: 600; }
+    .bonus-banner b { color: var(--sb-accent); }
+
+    .store { max-width: 760px; margin: 0 auto; padding: 20px 20px 56px; }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .card { background: var(--card-bg); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 18px 14px; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+    .card .amt { font-size: 2rem; font-weight: 800; line-height: 1; }
+    .card .use { font-size: .88rem; color: var(--color-text-muted); line-height: 1.25; min-height: 2.5em; }
+    .card .qty { margin-top: auto; }
+    .qty { display: flex; align-items: center; gap: 10px; }
+    .qty button { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--color-border); background: var(--card-bg); color: var(--color-text); font-size: 1.4rem; font-weight: 700; cursor: pointer; line-height: 1; }
+    .qty button:hover { border-color: var(--color-primary); }
+    .qty button:disabled { opacity: .35; cursor: default; }
+    .qty output { min-width: 2ch; font-size: 1.3rem; font-weight: 800; text-align: center; }
+
+    .summary { margin-top: 18px; background: var(--card-bg); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 18px 20px; }
+    .summary h2 { font-size: 1.2rem; margin: 0 0 10px; }
+    .lines { list-style: none; margin: 0 0 10px; padding: 0; }
+    .lines li { display: flex; justify-content: space-between; padding: 4px 0; }
+    .lines li.empty { color: var(--color-text-muted); }
+    .row { display: flex; justify-content: space-between; padding: 6px 0; border-top: 1px solid var(--color-border); font-weight: 600; }
+    .row.bonus { color: var(--sb-accent); }
+    .row.total { font-size: 1.15rem; font-weight: 800; }
+    .next-bonus { font-size: .9rem; color: var(--color-text-muted); margin: 6px 0 0; }
+
+    fieldset { border: 0; padding: 0; margin: 16px 0 0; }
+    legend { font-weight: 700; margin-bottom: 8px; }
+    .choice { display: flex; gap: 10px; align-items: center; border: 1px solid var(--color-border); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 8px; cursor: pointer; }
+    .choice input { width: 20px; height: 20px; accent-color: var(--color-primary); }
+    .choice small { display: block; color: var(--color-text-muted); font-weight: 400; }
+    .choice > span { font-weight: 600; }
+
+    .pay { display: grid; gap: 10px; margin-top: 18px; }
+    .pay .btn { text-align: center; width: 100%; box-sizing: border-box; }
+    .pay .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+    .pay-note { font-size: .88rem; color: var(--color-text-muted); margin: 4px 0 0; }
+
+    .how { margin-top: 28px; }
+    .how h2 { font-size: 1.2rem; margin: 0 0 8px; }
+    .how ul { margin: 0; padding-left: 1.2em; }
+    .how li { margin-bottom: 6px; }
+
+    @media (max-width: 640px) {
+      .sb-hero { padding: 22px 0 4px; }
+      .sb-hero .hero-logo { width: 120px; }
+      .sb-hero h1 { font-size: 1.9rem; }
+      .sb-hero p { font-size: .98rem; }
+      .store { padding: 14px 16px 44px; }
+      .cards { gap: 8px; }
+      .card { padding: 14px 6px; gap: 8px; }
+      .card .amt { font-size: 1.6rem; }
+      .card .use { font-size: .78rem; }
+      .qty { gap: 4px; }
+      .qty button { width: 34px; height: 34px; font-size: 1.15rem; border-width: 1.5px; }
+      .qty output { font-size: 1.15rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="../" class="logo"><img src="../images/katy-flex-logo-sm.png" alt="" width="64" height="48">Pickle-Balance</a>
+      <div class="sub-nav">
+        <a href="../schedule/">Schedule</a>
+        <a href="../#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="sb-hero">
+      <div class="container">
+        <img class="hero-logo" src="../images/katy-flex-logo.png" alt="Coach Katy &ldquo;the&rdquo; Savage flexing with a pickleball" width="520" height="392">
+        <h1>Savage Bucks</h1>
+        <p>Gift cards for classes, clinics and private lessons with Coach Katy, including the classes I teach with other coaches.</p>
+        <div class="bonus-banner">Holiday bonus: <b>$20 in Bonus Bucks</b> for every $100 you spend</div>
+      </div>
+    </section>
+
+    <div class="store">
+      <div class="cards">
+        <div class="card" data-amt="25">
+          <div class="amt">$25</div>
+          <div class="use">A class</div>
+          <div class="qty"><button type="button" class="minus" aria-label="Remove one $25 card">&minus;</button><output aria-live="polite">0</output><button type="button" class="plus" aria-label="Add one $25 card">+</button></div>
+        </div>
+        <div class="card" data-amt="40">
+          <div class="amt">$40</div>
+          <div class="use">A clinic or group class</div>
+          <div class="qty"><button type="button" class="minus" aria-label="Remove one $40 card">&minus;</button><output aria-live="polite">0</output><button type="button" class="plus" aria-label="Add one $40 card">+</button></div>
+        </div>
+        <div class="card" data-amt="65">
+          <div class="amt">$65</div>
+          <div class="use">A private lesson</div>
+          <div class="qty"><button type="button" class="minus" aria-label="Remove one $65 card">&minus;</button><output aria-live="polite">0</output><button type="button" class="plus" aria-label="Add one $65 card">+</button></div>
+        </div>
+      </div>
+
+      <section class="summary" aria-labelledby="sum-h">
+        <h2 id="sum-h">Your order</h2>
+        <ul class="lines" id="lines"><li class="empty">Tap + to add Savage Bucks.</li></ul>
+        <div class="row"><span>You pay</span><span id="subtotal">$0</span></div>
+        <div class="row bonus"><span>Bonus Bucks</span><span id="bonus">$0</span></div>
+        <div class="row total"><span>Total gift value</span><span id="value">$0</span></div>
+        <p class="next-bonus" id="nextBonus">Spend $100 to earn $20 in Bonus Bucks.</p>
+
+        <fieldset>
+          <legend>How do you want them?</legend>
+          <label class="choice"><input type="radio" name="delivery" value="Pick up at Chipshot" checked><span>Pick up at Chipshot<small>An envelope with your name, ready at the Chipshot Pickleball Daytona front desk.</small></span></label>
+          <label class="choice"><input type="radio" name="delivery" value="Email"><span>Email<small>Digital Savage Bucks sent to you, or straight to the person you&rsquo;re gifting.</small></span></label>
+        </fieldset>
+
+        <div class="pay">
+          <a class="btn btn-primary" id="payCard" href="https://buy.stripe.com/00w5kD2sr0Bf2d87Uv2sM04" target="_blank" rel="noopener" aria-disabled="true">Pay by card</a>
+          <a class="btn btn-secondary" id="payText" href="sms:+13235169164" aria-disabled="true">Pay by Venmo or Zelle: text me</a>
+          <p class="pay-note" id="cardNote">On the secure card checkout, enter the same number of each card, then choose pickup or email. Apple Pay and Google Pay work too.</p>
+        </div>
+      </section>
+
+      <section class="how">
+        <h2>How it works</h2>
+        <ul>
+          <li><strong>Order here.</strong> I&rsquo;ll text or email you to confirm, so please include your phone and email.</li>
+          <li><strong>Bonus Bucks are automatic:</strong> $20 for every $100 you spend. Spend $400, get $80 in Bonus Bucks.</li>
+          <li><strong>Pick up at Chipshot</strong> in an envelope with your name, or get them <strong>by email</strong> to give right away.</li>
+          <li><strong>Use them</strong> for my classes, clinics and private lessons, including classes I teach with other coaches.</li>
+        </ul>
+        <p class="pay-note">Questions? Text me at <a href="sms:+13235169164">323-516-9164</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img class="footer-logo" src="../images/katy-flex-logo.png" alt="Coach Katy &ldquo;the&rdquo; Savage flexing with a pickleball" width="260" height="196"><p>&copy; <span id="year"></span> Pickle-Balance. Pace yourself.</p></div>
+  </footer>
+  <script>
+  (function () {
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var qty = { 25: 0, 40: 0, 65: 0 };
+    var MAX = 40;
+    var $ = function (id) { return document.getElementById(id); };
+    var money = function (n) { return '$' + n.toLocaleString('en-US'); };
+
+    function update() {
+      var lines = $('lines'); lines.innerHTML = '';
+      var sub = 0, parts = [];
+      [25, 40, 65].forEach(function (a) {
+        var card = document.querySelector('.card[data-amt="' + a + '"]');
+        card.querySelector('output').textContent = qty[a];
+        card.querySelector('.minus').disabled = qty[a] === 0;
+        card.querySelector('.plus').disabled = qty[a] >= MAX;
+        if (qty[a]) {
+          var li = document.createElement('li');
+          var l = document.createElement('span'); l.textContent = qty[a] + ' × $' + a + ' Savage Bucks';
+          var r = document.createElement('span'); r.textContent = money(qty[a] * a);
+          li.appendChild(l); li.appendChild(r); lines.appendChild(li);
+          sub += qty[a] * a; parts.push(qty[a] + ' x $' + a);
+        }
+      });
+      if (!sub) { var e = document.createElement('li'); e.className = 'empty'; e.textContent = 'Tap + to add Savage Bucks.'; lines.appendChild(e); }
+      var bonus = Math.floor(sub / 100) * 20;
+      $('subtotal').textContent = money(sub);
+      $('bonus').textContent = '+ ' + money(bonus);
+      $('value').textContent = money(sub + bonus);
+      var toNext = 100 - (sub % 100);
+      $('nextBonus').textContent = sub === 0 ? 'Spend $100 to earn $20 in Bonus Bucks.'
+        : 'Add ' + money(toNext) + ' more to earn another $20 in Bonus Bucks.';
+
+      var delivery = document.querySelector('input[name="delivery"]:checked').value;
+      var off = sub === 0;
+      ['payCard', 'payText'].forEach(function (id) { $(id).setAttribute('aria-disabled', off ? 'true' : 'false'); });
+      var body = "Hi Katy! I'd like to buy Savage Bucks: " + parts.join(', ') + ' = ' + money(sub) +
+        (bonus ? ' (+ ' + money(bonus) + ' Bonus Bucks)' : '') + '. Delivery: ' + delivery +
+        '. I’ll pay by Venmo/Zelle. My name: ___ My email: ___';
+      $('payText').href = 'sms:+13235169164?&body=' + encodeURIComponent(body);
+    }
+
+    document.querySelectorAll('.card').forEach(function (card) {
+      var a = +card.dataset.amt;
+      card.querySelector('.plus').addEventListener('click', function () { if (qty[a] < MAX) { qty[a]++; update(); } });
+      card.querySelector('.minus').addEventListener('click', function () { if (qty[a] > 0) { qty[a]--; update(); } });
+    });
+    document.querySelectorAll('input[name="delivery"]').forEach(function (r) { r.addEventListener('change', update); });
+    update();
+  })();
+  </script>
+</body>
+</html>
