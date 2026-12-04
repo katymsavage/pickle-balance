@@ -451,5 +451,5 @@ a { color: var(--color-primary-dark); }
 
 .news-banner { display: block; text-align: center; padding: 10px 16px; background: #0b6e6d; color: #fff; text-decoration: none; font-size: .95rem; line-height: 1.35; }
 .news-banner:hover { background: #095857; }
-.nav-cta.nav-sb { background: #0b6e6d; color: #fff !important; white-space: nowrap; }
-.nav-cta.nav-sb:hover { background: #095857; }
+.btn-sb { background: #0b6e6d; color: #fff; border: 2px solid #0b6e6d; }
+.btn-sb:hover { background: #095857; border-color: #095857; color: #fff; }
