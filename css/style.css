@@ -453,3 +453,7 @@ a { color: var(--color-primary-dark); }
 .news-banner:hover { background: #095857; }
 .btn-sb { background: #0b6e6d; color: #fff; border: 2px solid #0b6e6d; }
 .btn-sb:hover { background: #095857; border-color: #095857; color: #fff; }
+
+.steps-title { text-align: center; font-size: 1.35rem; margin: 28px 0 16px; }
+.step-link { display: inline-block; margin-top: 8px; font-weight: 600; text-decoration: none; }
+.step-link:hover { text-decoration: underline; }
