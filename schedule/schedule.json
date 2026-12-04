@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T05:44",
-  "from": "2026-12-03",
-  "to": "2027-01-07",
+  "updated": "2026-12-04T05:43",
+  "from": "2026-12-04",
+  "to": "2027-01-08",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -76,26 +76,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-12-03",
-      "start": "11:00",
-      "end": "12:00",
-      "kind": "class",
-      "coaches": "Clinic with Katy",
-      "level": "All levels",
-      "price": "$25 per person, paid to instructor",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Move Your Feet!"
-    },
-    {
-      "date": "2026-12-03",
-      "start": "14:00",
-      "end": "19:00",
-      "kind": "booked"
-    },
     {
       "date": "2026-12-04",
       "start": "14:00",
@@ -597,6 +577,20 @@
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
       "title": "Dink. Drill. Dominate!"
+    },
+    {
+      "date": "2027-01-07",
+      "start": "11:00",
+      "end": "12:00",
+      "kind": "class",
+      "coaches": "Clinic with Katy",
+      "level": "All levels",
+      "price": "$25 per person, paid to instructor",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Move Your Feet!"
     }
   ]
 }
