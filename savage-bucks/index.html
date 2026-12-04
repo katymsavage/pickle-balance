@@ -59,6 +59,19 @@
     .pay .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
     .pay-note { font-size: .88rem; color: var(--color-text-muted); margin: 4px 0 0; }
 
+    .never { margin: 10px 0 0; font-weight: 700; color: var(--color-text); }
+    .gift { margin-top: 14px; border: 1px solid var(--color-border); border-radius: var(--radius); padding: 10px 14px; }
+    .gift summary { cursor: pointer; font-weight: 700; padding: 4px 0; }
+    .gift label { display: block; margin-top: 10px; font-weight: 600; font-size: .95rem; }
+    .gift .opt { font-weight: 400; color: var(--color-text-muted); }
+    .gift input, .gift textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; font: inherit; color: var(--color-text); background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; }
+    .btn-card { background: #0b6e6d; }
+    .btn-card:hover { background: #095857; }
+    @media (prefers-color-scheme: dark) { .btn-card { background: #5fd0cc; color: #0A101C; } .btn-card:hover { background: #4bbcb8; } }
+    .card-steps { font-size: .9rem; color: var(--color-text-muted); background: var(--sb-accent-soft); border-radius: 8px; padding: 10px 12px; }
+    .card-steps strong { color: var(--color-text); }
+    .card-steps ol { margin: 6px 0 0; padding-left: 1.2em; }
+    .card-steps li { margin-bottom: 4px; }
     .how { margin-top: 28px; }
     .how h2 { font-size: 1.2rem; margin: 0 0 8px; }
     .how ul { margin: 0; padding-left: 1.2em; }
@@ -98,6 +111,7 @@
         <h1>Savage Bucks</h1>
         <p>Gift cards for classes, clinics and private lessons with Coach Katy, including the classes I teach with other coaches.</p>
         <div class="bonus-banner">Holiday bonus: <b>$20 in Bonus Bucks</b> for every $100 you spend</div>
+        <p class="never">Savage Bucks never expire.</p>
       </div>
     </section>
 
@@ -130,14 +144,27 @@
 
         <fieldset>
           <legend>How do you want them?</legend>
-          <label class="choice"><input type="radio" name="delivery" value="Pick up at Chipshot" checked><span>Pick up at Chipshot<small>An envelope with your name, ready at the Chipshot Pickleball Daytona front desk.</small></span></label>
-          <label class="choice"><input type="radio" name="delivery" value="Email"><span>Email<small>Digital Savage Bucks sent to you, or straight to the person you&rsquo;re gifting.</small></span></label>
+          <label class="choice"><input type="radio" name="delivery" value="Pick up gift cards at Chipshot" checked><span>Pick up gift cards at Chipshot<small>Physical Savage Bucks cards in an envelope with your name, at the Chipshot Pickleball Daytona front desk.</small></span></label>
+          <label class="choice"><input type="radio" name="delivery" value="Email"><span>Email<small>Digital Savage Bucks sent to you, or straight to the person you&rsquo;re gifting with a personal message.</small></span></label>
         </fieldset>
 
+        <details class="gift">
+          <summary>Is it a gift? Add their name and a message</summary>
+          <label>Their name<input type="text" id="giftName" maxlength="80" autocomplete="off"></label>
+          <label>Their email <span class="opt">(if we&rsquo;re emailing it to them)</span><input type="email" id="giftEmail" maxlength="120" autocomplete="off"></label>
+          <label>Gift message<textarea id="giftMsg" rows="3" maxlength="255"></textarea></label>
+        </details>
+
         <div class="pay">
-          <a class="btn btn-primary" id="payCard" href="https://buy.stripe.com/00w5kD2sr0Bf2d87Uv2sM04" target="_blank" rel="noopener" aria-disabled="true">Pay by card</a>
-          <a class="btn btn-secondary" id="payText" href="sms:+13235169164" aria-disabled="true">Pay by Venmo or Zelle: text me</a>
-          <p class="pay-note" id="cardNote">On the secure card checkout, enter the same number of each card, then choose pickup or email. Apple Pay and Google Pay work too.</p>
+          <a class="btn btn-primary" id="payText" href="sms:+13235169164" aria-disabled="true">Pay by Venmo or Zelle: text me</a>
+          <a class="btn btn-primary btn-card" id="payCard" href="https://buy.stripe.com/00w5kD2sr0Bf2d87Uv2sM04" target="_blank" rel="noopener" aria-disabled="true">Pay by card, Apple Pay or Google Pay</a>
+          <div class="card-steps" id="cardSteps">
+            <strong>Paying by card? Re-enter your order on the next page:</strong>
+            <ol>
+              <li id="stepQty">Set the same number of each card. Change the $25 quantity, and tap &ldquo;Add&rdquo; for $40 or $65 cards.</li>
+              <li>Choose pickup or email, and add your gift details if it&rsquo;s a gift.</li>
+            </ol>
+          </div>
         </div>
       </section>
 
@@ -145,9 +172,9 @@
         <h2>How it works</h2>
         <ul>
           <li><strong>Order here.</strong> I&rsquo;ll text or email you to confirm, so please include your phone and email.</li>
-          <li><strong>Bonus Bucks are automatic:</strong> $20 for every $100 you spend. Spend $400, get $80 in Bonus Bucks.</li>
-          <li><strong>Pick up at Chipshot</strong> in an envelope with your name, or get them <strong>by email</strong> to give right away.</li>
+          <li><strong>Pick up physical gift cards at Chipshot</strong> in an envelope with your name, or get them <strong>by email</strong> to give right away.</li>
           <li><strong>Use them</strong> for my classes, clinics and private lessons, including classes I teach with other coaches.</li>
+          <li><strong>Savage Bucks never expire.</strong></li>
         </ul>
         <p class="pay-note">Questions? Text me at <a href="sms:+13235169164">323-516-9164</a>.</p>
       </section>
@@ -194,9 +221,14 @@
       var delivery = document.querySelector('input[name="delivery"]:checked').value;
       var off = sub === 0;
       ['payCard', 'payText'].forEach(function (id) { $(id).setAttribute('aria-disabled', off ? 'true' : 'false'); });
+      var gn = $('giftName').value.trim(), ge = $('giftEmail').value.trim(), gm = $('giftMsg').value.trim();
+      var gift = (gn || ge || gm) ? ' Gift for: ' + (gn || '___') + (ge ? ' (' + ge + ')' : '') + '.' + (gm ? ' Message: \u201c' + gm + '\u201d' : '') : '';
       var body = "Hi Katy! I'd like to buy Savage Bucks: " + parts.join(', ') + ' = ' + money(sub) +
         (bonus ? ' (+ ' + money(bonus) + ' Bonus Bucks)' : '') + '. Delivery: ' + delivery +
-        '. I’ll pay by Venmo/Zelle. My name: ___ My email: ___';
+        '.' + gift + ' I’ll pay by Venmo/Zelle. My name: ___ My email: ___';
+      $('stepQty').textContent = sub ? 'Set the same quantities: ' + parts.map(function (x) { return x.replace(' x ', ' \u00d7 '); }).join(', ') +
+        '. Change the $25 quantity, and tap \u201cAdd\u201d for $40 or $65 cards.'
+        : 'Set the same number of each card. Change the $25 quantity, and tap \u201cAdd\u201d for $40 or $65 cards.';
       $('payText').href = 'sms:+13235169164?&body=' + encodeURIComponent(body);
     }
 
@@ -206,6 +238,7 @@
       card.querySelector('.minus').addEventListener('click', function () { if (qty[a] > 0) { qty[a]--; update(); } });
     });
     document.querySelectorAll('input[name="delivery"]').forEach(function (r) { r.addEventListener('change', update); });
+    ['giftName', 'giftEmail', 'giftMsg'].forEach(function (id) { $(id).addEventListener('input', update); });
     update();
   })();
   </script>

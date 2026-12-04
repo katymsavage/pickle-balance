@@ -446,3 +446,7 @@ a { color: var(--color-primary-dark); }
 
 .schedule-cta { text-align: center; }
 .schedule-cta .section-intro { margin-left: auto; margin-right: auto; }
+
+.news-banner { display: block; text-align: center; padding: 10px 16px; background: #0b6e6d; color: #fff; text-decoration: none; font-size: .95rem; line-height: 1.35; }
+.news-banner:hover { background: #095857; }
+@media (prefers-color-scheme: dark) { .news-banner { background: #CFFF0A; color: #0A101C; } .news-banner:hover { background: #b8e600; } }
