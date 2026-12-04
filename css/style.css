@@ -457,3 +457,5 @@ a { color: var(--color-primary-dark); }
 .steps-title { text-align: center; font-size: 1.35rem; margin: 28px 0 16px; }
 .step-link { display: inline-block; margin-top: 8px; font-weight: 600; text-decoration: none; }
 .step-link:hover { text-decoration: underline; }
+
+@media (prefers-color-scheme: dark) { .method-number { color: #0A101C; } }
