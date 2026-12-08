@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T05:44",
-  "from": "2026-12-07",
-  "to": "2027-01-11",
+  "updated": "2026-12-08T05:44",
+  "from": "2026-12-08",
+  "to": "2027-01-12",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -76,38 +76,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-12-07",
-      "start": "11:00",
-      "end": "12:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-07",
-      "start": "16:00",
-      "end": "17:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-07",
-      "start": "18:00",
-      "end": "19:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-07",
-      "start": "19:00",
-      "end": "20:00",
-      "kind": "class",
-      "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 \u2013 4.0",
-      "price": "$40 per person",
-      "location": "Pictona at Holly Hill",
-      "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
-      "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
-      "signup_label": "Register on CourtReserve",
-      "title": "Master Class with Katy & Evan: Drives"
-    },
     {
       "date": "2026-12-08",
       "start": "13:00",
@@ -211,9 +179,21 @@
       "title": "Move Your Feet!"
     },
     {
+      "date": "2026-12-10",
+      "start": "12:00",
+      "end": "14:00",
+      "kind": "booked"
+    },
+    {
       "date": "2026-12-11",
       "start": "16:00",
       "end": "17:00",
+      "kind": "booked"
+    },
+    {
+      "date": "2026-12-14",
+      "start": "11:00",
+      "end": "12:00",
       "kind": "booked"
     },
     {
