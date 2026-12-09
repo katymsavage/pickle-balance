@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T05:44",
-  "from": "2026-12-08",
-  "to": "2027-01-12",
+  "updated": "2026-12-09T05:43",
+  "from": "2026-12-09",
+  "to": "2027-01-13",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -76,40 +76,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-12-08",
-      "start": "13:00",
-      "end": "14:00",
-      "kind": "booked"
-    },
-    {
-      "date": "2026-12-08",
-      "start": "18:00",
-      "end": "19:00",
-      "kind": "class",
-      "coaches": "Clinic with Lane & Katy",
-      "level": null,
-      "price": "$40 per player, paid to instructors",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Mixed Dubs"
-    },
-    {
-      "date": "2026-12-08",
-      "start": "19:00",
-      "end": "20:00",
-      "kind": "class",
-      "coaches": "Clinic with Katy",
-      "level": "All levels",
-      "price": "$25 per person, paid to instructor",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Move Your Feet!"
-    },
     {
       "date": "2026-12-09",
       "start": "11:00",
@@ -204,6 +170,12 @@
     },
     {
       "date": "2026-12-15",
+      "start": "13:00",
+      "end": "14:00",
+      "kind": "booked"
+    },
+    {
+      "date": "2026-12-15",
       "start": "18:00",
       "end": "19:00",
       "kind": "class",
@@ -285,6 +257,12 @@
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
       "title": "Move Your Feet!"
+    },
+    {
+      "date": "2026-12-17",
+      "start": "14:00",
+      "end": "19:00",
+      "kind": "booked"
     },
     {
       "date": "2026-12-21",
@@ -472,6 +450,40 @@
       "date": "2027-01-07",
       "start": "11:00",
       "end": "12:00",
+      "kind": "class",
+      "coaches": "Clinic with Katy",
+      "level": "All levels",
+      "price": "$25 per person, paid to instructor",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Move Your Feet!"
+    },
+    {
+      "date": "2027-01-12",
+      "start": "13:00",
+      "end": "14:30",
+      "kind": "booked"
+    },
+    {
+      "date": "2027-01-12",
+      "start": "18:00",
+      "end": "19:00",
+      "kind": "class",
+      "coaches": "Clinic with Lane & Katy",
+      "level": null,
+      "price": "$40 per player, paid to instructors",
+      "location": "Chipshot Pickleball Daytona",
+      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup_label": null,
+      "title": "Mixed Dubs"
+    },
+    {
+      "date": "2027-01-12",
+      "start": "19:00",
+      "end": "20:00",
       "kind": "class",
       "coaches": "Clinic with Katy",
       "level": "All levels",
