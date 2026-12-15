@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T05:45",
-  "from": "2026-12-14",
-  "to": "2027-01-18",
+  "updated": "2026-12-15T05:45",
+  "from": "2026-12-15",
+  "to": "2027-01-19",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -78,7 +78,7 @@
   "events": [
     {
       "date": "2026-12-15",
-      "start": "11:00",
+      "start": "09:00",
       "end": "12:00",
       "kind": "booked"
     },
@@ -463,6 +463,20 @@
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
       "title": "Move Your Feet!"
+    },
+    {
+      "date": "2027-01-18",
+      "start": "19:00",
+      "end": "20:00",
+      "kind": "class",
+      "coaches": "Coach Katy & Coach Evan",
+      "level": "3.0 \u2013 4.0",
+      "price": "$40 per person",
+      "location": "Pictona at Holly Hill",
+      "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
+      "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
+      "signup_label": "Register on CourtReserve",
+      "title": "Master Class with Katy & Evan: Serves & Returns"
     }
   ]
 }
