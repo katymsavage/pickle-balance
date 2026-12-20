@@ -16,3 +16,9 @@ The contact form posts to a Formspree endpoint set in the `action` attribute of 
 ## Local preview
 
 Just open `index.html` in a browser — no build step required.
+
+## Short sign-up links
+
+`picklebalance.co/feet`, `/duos`, `/duos2`, `/ddd`, `/mixed` and `/master` send people to the next session of that class. Each folder holds a tiny page that runs `js/go.js`, which looks the class up in `schedule/schedule.json` by its `key`. `/duos2` is the second Duos 'n Pros slot of the day.
+
+The link goes straight to that date's OpenCourt page when `direct_links` in `scripts/schedule_config.json` has an entry for it, and to the class's general sign-up page when it doesn't. After adding new links, run `python3 scripts/build_schedule.py --links-only`.

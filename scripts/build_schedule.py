@@ -3,6 +3,11 @@
 
 Usage:
     python3 scripts/build_schedule.py RAW_EVENTS.json [--today YYYY-MM-DD]
+    python3 scripts/build_schedule.py --links-only
+
+--links-only re-applies the "direct_links" from the config to the existing
+schedule/schedule.json (no calendar export needed), e.g. after adding this
+week's OpenCourt links.
 
 RAW_EVENTS.json is a JSON list of Google Calendar events (each with "summary",
 "start" and "end"; optional "status" and "transparency"). It holds private details, so keep it
@@ -56,6 +61,19 @@ def classify(summary, cfg):
     return None, None
 
 
+def apply_direct_links(events, cfg):
+    """Point a class's Sign up at its own OpenCourt page when a direct link is configured."""
+    for item in events:
+        if item.get("kind") != "class" or not item.get("key"):
+            continue
+        for link in cfg.get("direct_links", []):
+            if (link["key"] == item["key"] and link["date"] == item["date"]
+                    and link.get("start", item["start"]) == item["start"]):
+                item["signup"] = link["url"]
+                break
+    return events
+
+
 def build(raw_events, cfg, today):
     tz = ZoneInfo(cfg["timezone"])
     horizon = today + timedelta(days=cfg["days_ahead"])
@@ -91,8 +109,10 @@ def build(raw_events, cfg, today):
                     title = f"{rule['title']}: {m.group(1).strip()}"
             item.update({k: rule.get(k) for k in ("coaches", "level", "price", "location", "blurb", "signup", "signup_label")})
             item["title"] = title
+            item["key"] = rule.get("key")
         out.append(item)
     out.sort(key=lambda x: (x["date"], x["start"]))
+    apply_direct_links(out, cfg)
     return {
         "updated": datetime.now(tz).strftime("%Y-%m-%dT%H:%M"),
         "from": today.isoformat(),
@@ -109,6 +129,22 @@ def main():
     if not args:
         sys.exit(__doc__)
     cfg = json.loads(CONFIG.read_text())
+    if args[0] == "--links-only":
+        data = json.loads(OUT.read_text())
+        titles = {r["title"]: r for r in cfg["classes"]}
+        for item in data["events"]:
+            if item.get("kind") != "class":
+                continue
+            base = item["title"].split(":")[0]
+            rule = titles.get(base)
+            if rule:
+                item["key"] = rule.get("key")
+                item["signup"] = rule.get("signup")  # reset, then apply direct links
+        apply_direct_links(data["events"], cfg)
+        OUT.write_text(json.dumps(data, indent=2) + "\n")
+        n = sum(1 for e in data["events"] if "/schedule/event/" in (e.get("signup") or ""))
+        print(f"Updated {OUT.relative_to(ROOT)}: {n} classes now link straight to their sign-up page")
+        return
     tz = ZoneInfo(cfg["timezone"])
     today = datetime.now(tz).date()
     if "--today" in args:

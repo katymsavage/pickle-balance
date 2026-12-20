@@ -11,6 +11,7 @@
         "dink drill dominate"
       ],
       "title": "Dink. Drill. Dominate!",
+      "key": "ddd",
       "coaches": "Clinic with Lisa & Katy",
       "level": "Intermediate",
       "price": "$40 per person, paid to coaches (cash, Zelle or Venmo)",
@@ -27,6 +28,7 @@
         "duos ’n pros"
       ],
       "title": "Duos 'n Pros",
+      "key": "duos",
       "coaches": "Clinic by Katy & Lisa",
       "level": null,
       "price": "$40 per person, paid to instructor",
@@ -42,6 +44,7 @@
         "mixed doubles clinic"
       ],
       "title": "Mixed Dubs",
+      "key": "mixed",
       "coaches": "Clinic with Lane & Katy",
       "level": null,
       "price": "$40 per player, paid to instructors",
@@ -54,6 +57,7 @@
         "coached round robin"
       ],
       "title": "Coached Round Robin",
+      "key": "crr",
       "coaches": "Coach Katy & Coach Lisa",
       "level": "Intermediate",
       "price": "$25",
@@ -67,6 +71,7 @@
         "with evan"
       ],
       "title": "Master Class with Katy & Evan",
+      "key": "master",
       "title_from_event": true,
       "coaches": "Coach Katy & Coach Evan",
       "level": "3.0 – 4.0",
@@ -83,6 +88,7 @@
         "picklebalance"
       ],
       "title": "Pickle-Balance",
+      "key": "balance",
       "coaches": "Coach Katy",
       "level": "All levels",
       "price": "$25",
@@ -95,6 +101,7 @@
         "move your feet"
       ],
       "title": "Move Your Feet!",
+      "key": "feet",
       "coaches": "Clinic with Katy",
       "level": "All levels",
       "price": "$25 per person, paid to instructor",
@@ -109,12 +116,50 @@
         "4.0-4.5"
       ],
       "title": "Drill Like a 4.5",
+      "key": "drill45",
       "coaches": "Coach Katy & Coach Lane",
       "level": "4.0+ working toward 4.5",
       "price": "$30",
       "location": "Chipshot Pickleball Daytona",
       "blurb": "Week-to-week progression for advanced players, one skill focus per session.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage"
+    }
+  ],
+  "_direct_links_readme": "Direct sign-up links for single class dates. When an entry's key and date (and start, if given) match a class on the schedule, its Sign up button and short link (picklebalance.co/<key>) go straight to that class instead of the general page. Get a link from OpenCourt: open the class, tap Invite, Copy invitation link. Old dates can be deleted any time.",
+  "direct_links": [
+    {
+      "key": "feet",
+      "date": "2026-12-22",
+      "start": "18:00",
+      "url": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/531dfbdc-f397-47f9-a5be-f292cc37a891"
+    },
+    {
+      "key": "duos",
+      "date": "2026-12-23",
+      "start": "12:00",
+      "url": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/77b1070c-1930-46b6-9543-f09b7361cbc9"
+    },
+    {
+      "key": "duos",
+      "date": "2026-12-23",
+      "start": "12:30",
+      "url": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/2145f836-a7d6-4a62-ac86-8c46e69295ef"
+    },
+    {
+      "key": "ddd",
+      "date": "2026-12-23",
+      "url": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/5a669dd4-b32b-49b6-bf49-9e87b5a732dc"
+    },
+    {
+      "key": "feet",
+      "date": "2026-12-24",
+      "start": "11:00",
+      "url": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/1e999eaa-c7c9-4020-aab3-060b4bce98a6"
+    },
+    {
+      "key": "mixed",
+      "date": "2027-01-12",
+      "url": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/baa1ae7a-9b41-4a91-96d5-5d4bc2d4e02e"
     }
   ],
   "booked_patterns": [

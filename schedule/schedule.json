@@ -112,7 +112,8 @@
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
       "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
       "signup_label": "Register on CourtReserve",
-      "title": "Master Class with Katy & Evan: Resets"
+      "title": "Master Class with Katy & Evan: Resets",
+      "key": "master"
     },
     {
       "date": "2026-12-22",
@@ -130,9 +131,10 @@
       "price": "$25 per person, paid to instructor",
       "location": "Chipshot Pickleball Daytona",
       "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/531dfbdc-f397-47f9-a5be-f292cc37a891",
       "signup_label": null,
-      "title": "Move Your Feet!"
+      "title": "Move Your Feet!",
+      "key": "feet"
     },
     {
       "date": "2026-12-23",
@@ -150,9 +152,10 @@
       "price": "$40 per person, paid to instructor",
       "location": "Chipshot Pickleball Daytona",
       "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/77b1070c-1930-46b6-9543-f09b7361cbc9",
       "signup_label": null,
-      "title": "Duos 'n Pros"
+      "title": "Duos 'n Pros",
+      "key": "duos"
     },
     {
       "date": "2026-12-23",
@@ -164,9 +167,10 @@
       "price": "$40 per person, paid to instructor",
       "location": "Chipshot Pickleball Daytona",
       "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/2145f836-a7d6-4a62-ac86-8c46e69295ef",
       "signup_label": null,
-      "title": "Duos 'n Pros"
+      "title": "Duos 'n Pros",
+      "key": "duos"
     },
     {
       "date": "2026-12-23",
@@ -178,9 +182,10 @@
       "price": "$40 per person, paid to coaches (cash, Zelle or Venmo)",
       "location": "Chipshot Pickleball Daytona",
       "blurb": "Focused drills and coached gameplay, with a different focus each week. Improve consistency, shot selection and movement, followed by guided play with live feedback.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/5a669dd4-b32b-49b6-bf49-9e87b5a732dc",
       "signup_label": null,
-      "title": "Dink. Drill. Dominate!"
+      "title": "Dink. Drill. Dominate!",
+      "key": "ddd"
     },
     {
       "date": "2026-12-23",
@@ -198,9 +203,10 @@
       "price": "$25 per person, paid to instructor",
       "location": "Chipshot Pickleball Daytona",
       "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/1e999eaa-c7c9-4020-aab3-060b4bce98a6",
       "signup_label": null,
-      "title": "Move Your Feet!"
+      "title": "Move Your Feet!",
+      "key": "feet"
     },
     {
       "date": "2026-12-28",
@@ -220,7 +226,8 @@
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
       "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
       "signup_label": "Register on CourtReserve",
-      "title": "Master Class with Katy & Evan: Drop-Shots"
+      "title": "Master Class with Katy & Evan: Drop-Shots",
+      "key": "master"
     },
     {
       "date": "2027-01-05",
@@ -234,7 +241,8 @@
       "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Mixed Dubs"
+      "title": "Mixed Dubs",
+      "key": "mixed"
     },
     {
       "date": "2027-01-05",
@@ -248,7 +256,8 @@
       "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Move Your Feet!"
+      "title": "Move Your Feet!",
+      "key": "feet"
     },
     {
       "date": "2027-01-06",
@@ -262,7 +271,8 @@
       "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Duos 'n Pros"
+      "title": "Duos 'n Pros",
+      "key": "duos"
     },
     {
       "date": "2027-01-06",
@@ -276,7 +286,8 @@
       "blurb": "Bring your partner. Play the Pros. Diagnose your gameplay. Video analysis and shot-by-shot stats to take home.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Duos 'n Pros"
+      "title": "Duos 'n Pros",
+      "key": "duos"
     },
     {
       "date": "2027-01-06",
@@ -290,7 +301,8 @@
       "blurb": "Focused drills and coached gameplay, with a different focus each week. Improve consistency, shot selection and movement, followed by guided play with live feedback.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Dink. Drill. Dominate!"
+      "title": "Dink. Drill. Dominate!",
+      "key": "ddd"
     },
     {
       "date": "2027-01-06",
@@ -310,7 +322,8 @@
       "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Move Your Feet!"
+      "title": "Move Your Feet!",
+      "key": "feet"
     },
     {
       "date": "2027-01-12",
@@ -328,9 +341,10 @@
       "price": "$40 per player, paid to instructors",
       "location": "Chipshot Pickleball Daytona",
       "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
+      "signup": "https://app.getopencourt.com/club/chipshotdaytona/schedule/event/baa1ae7a-9b41-4a91-96d5-5d4bc2d4e02e",
       "signup_label": null,
-      "title": "Mixed Dubs"
+      "title": "Mixed Dubs",
+      "key": "mixed"
     },
     {
       "date": "2027-01-12",
@@ -344,7 +358,8 @@
       "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Move Your Feet!"
+      "title": "Move Your Feet!",
+      "key": "feet"
     },
     {
       "date": "2027-01-13",
@@ -358,7 +373,8 @@
       "blurb": "Focused drills and coached gameplay, with a different focus each week. Improve consistency, shot selection and movement, followed by guided play with live feedback.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Dink. Drill. Dominate!"
+      "title": "Dink. Drill. Dominate!",
+      "key": "ddd"
     },
     {
       "date": "2027-01-14",
@@ -372,7 +388,8 @@
       "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Move Your Feet!"
+      "title": "Move Your Feet!",
+      "key": "feet"
     },
     {
       "date": "2027-01-18",
@@ -386,7 +403,8 @@
       "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
       "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
       "signup_label": "Register on CourtReserve",
-      "title": "Master Class with Katy & Evan: Serves & Returns"
+      "title": "Master Class with Katy & Evan: Serves & Returns",
+      "key": "master"
     },
     {
       "date": "2027-01-19",
@@ -400,7 +418,8 @@
       "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Mixed Dubs"
+      "title": "Mixed Dubs",
+      "key": "mixed"
     },
     {
       "date": "2027-01-20",
@@ -414,7 +433,8 @@
       "blurb": "Focused drills and coached gameplay, with a different focus each week. Improve consistency, shot selection and movement, followed by guided play with live feedback.",
       "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
       "signup_label": null,
-      "title": "Dink. Drill. Dominate!"
+      "title": "Dink. Drill. Dominate!",
+      "key": "ddd"
     }
   ]
 }
