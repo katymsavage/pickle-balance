@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T05:45",
-  "from": "2026-12-20",
-  "to": "2027-01-24",
+  "updated": "2026-12-21T05:44",
+  "from": "2026-12-21",
+  "to": "2027-01-25",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
   "offerings": [
@@ -77,12 +77,6 @@
   ],
   "events": [
     {
-      "date": "2026-12-20",
-      "start": "12:30",
-      "end": "14:30",
-      "kind": "booked"
-    },
-    {
       "date": "2026-12-21",
       "start": "12:00",
       "end": "13:00",
@@ -114,6 +108,12 @@
       "signup_label": "Register on CourtReserve",
       "title": "Master Class with Katy & Evan: Resets",
       "key": "master"
+    },
+    {
+      "date": "2026-12-22",
+      "start": "11:00",
+      "end": "13:00",
+      "kind": "booked"
     },
     {
       "date": "2026-12-22",
