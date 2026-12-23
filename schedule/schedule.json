@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:45",
+  "updated": "2026-12-22T19:24",
   "from": "2026-12-22",
   "to": "2027-01-26",
   "contact_phone": "323-516-9164",
@@ -194,49 +194,10 @@
       "kind": "booked"
     },
     {
-      "date": "2027-01-04",
-      "start": "19:00",
-      "end": "20:00",
-      "kind": "class",
-      "coaches": "Coach Katy & Coach Evan",
-      "level": "3.0 \u2013 4.0",
-      "price": "$40 per person",
-      "location": "Pictona at Holly Hill",
-      "blurb": "Train with two of Pictona's top coaches. Each class drills one fundamental, like kitchen volleys, serve & return or resets, with real reps and on-the-spot form fixes.",
-      "signup": "https://app.courtreserve.com/EventsCalendar/Index?viewType=Month",
-      "signup_label": "Register on CourtReserve",
-      "title": "Master Class with Katy & Evan: Drop-Shots",
-      "key": "master"
-    },
-    {
-      "date": "2027-01-05",
-      "start": "18:00",
-      "end": "19:00",
-      "kind": "class",
-      "coaches": "Clinic with Lane & Katy",
-      "level": null,
-      "price": "$40 per player, paid to instructors",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Bring your partner or come solo. For anyone looking to be a better partner in mixed doubles: learn to play smarter, target shots, and work as a team.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Mixed Dubs",
-      "key": "mixed"
-    },
-    {
-      "date": "2027-01-05",
-      "start": "19:00",
-      "end": "20:00",
-      "kind": "class",
-      "coaches": "Clinic with Katy",
-      "level": "All levels",
-      "price": "$25 per person, paid to instructor",
-      "location": "Chipshot Pickleball Daytona",
-      "blurb": "Footwork takes practice, but it will make you speedy and prevent falls. Come learn how to move your feet better on the court.",
-      "signup": "https://app.getopencourt.com/club/chipshotdaytona/coaches/katy-savage",
-      "signup_label": null,
-      "title": "Move Your Feet!",
-      "key": "feet"
+      "date": "2026-12-28",
+      "start": "13:00",
+      "end": "14:00",
+      "kind": "booked"
     },
     {
       "date": "2027-01-06",
@@ -287,6 +248,12 @@
       "date": "2027-01-06",
       "start": "15:00",
       "end": "16:00",
+      "kind": "booked"
+    },
+    {
+      "date": "2027-01-06",
+      "start": "16:00",
+      "end": "17:00",
       "kind": "booked"
     },
     {

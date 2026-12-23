@@ -23,6 +23,8 @@ Privacy rules (see scripts/schedule_config.json):
   * Canceled events are dropped: ones deleted in Google Calendar (status
     "cancelled") and ones she keeps but renames, e.g. "Cancelled Joe B at
     Chipshot" or "CANCELED - lesson" (any spelling of "cancel" in the title).
+  * Days inside a "hidden_dates" range (e.g. a vacation) are left off
+    entirely, classes included.
 """
 import json
 import re
@@ -48,6 +50,12 @@ CANCELLED = re.compile(r"\bcancel(?:l?ed|lation)?\b", re.I)
 
 def is_cancelled(ev):
     return ev.get("status") == "cancelled" or bool(CANCELLED.search(ev.get("summary") or ""))
+
+
+def is_hidden_date(d, cfg):
+    """True if d falls in one of the config's "hidden_dates" ranges (inclusive)."""
+    iso = d.isoformat()
+    return any(r["from"] <= iso <= r["to"] for r in cfg.get("hidden_dates", []))
 
 
 def classify(summary, cfg):
@@ -94,6 +102,8 @@ def build(raw_events, cfg, today):
         s, e = parse_dt(start["dateTime"], tz), parse_dt(end["dateTime"], tz)
         if not (today <= s.date() <= horizon):
             continue
+        if is_hidden_date(s.date(), cfg):
+            continue  # e.g. vacation: the whole day is left off the page
         item = {
             "date": s.date().isoformat(),
             "start": s.strftime("%H:%M"),

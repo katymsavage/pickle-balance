@@ -4,6 +4,14 @@
   "timezone": "America/New_York",
   "contact_phone": "323-516-9164",
   "early_roster_note": "Some classes don't open for sign-up until closer to the date. Want a spot now? Text me and I'll put you on the roster early.",
+  "_hidden_dates_readme": "Date ranges (inclusive) left off the public schedule entirely, e.g. vacations. Nothing on these days is shown, not even classes. Old ranges can be deleted any time.",
+  "hidden_dates": [
+    {
+      "from": "2026-12-29",
+      "to": "2027-01-05",
+      "note": "Vacation"
+    }
+  ],
   "classes": [
     {
       "match": [
